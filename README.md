@@ -3,6 +3,6 @@
 
 
 <p align="center" >
-{\Huge $\textsf{\color{#cf0e18}me!}$}
+$$\Huge \textsf{\color{#cf0e18}me!}$$
 </p>
 <p align="center">
